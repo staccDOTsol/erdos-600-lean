@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # erdos-600-lean
 
 Standalone zero-Mathlib Lean 4.37.1 formalization proving exact monotonicity, `e(n, 1) = 1`, the handshaking lemma, even-degree rigidity via fixed-point-free involution, the universal upper bound `e(n, 2) <= n * floor((n - 1) / 2) + 1`, the complete-graph lower bound `K_{r+2}`, and exact small values for Erdos Problem #600 (edges in triangles).
